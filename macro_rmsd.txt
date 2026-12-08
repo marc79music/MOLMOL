@@ -1,0 +1,19 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbD_20.pdb
+XMacStand sausage_rmsd.mac
+SelectMol 'name != "mean"'
+RemoveMol
+SelectBond ''
+StyleBond invisible
+SelectAtom ''
+Fit to_axes
+CalcSecondary
+PaintRibbon atom_smooth
+SelectAtom '@CA'
+ColorAtom 0.7 0.7 0.7
+SelectAtom '@CA & res.helix'
+ColorAtom 1 0 0
+SelectAtom '@CA & res.sheet'
+ColorAtom 0 1 1
+PlotPar 21 29.7 18 0 500 0 1 1 0 3 1.0 75
+

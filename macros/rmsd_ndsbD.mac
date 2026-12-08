@@ -1,0 +1,20 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbD_20.pdb
+XMacStand sausage.mac
+DialSelect on
+SelectMol 'name != "mean"'
+RemoveMol
+DialStyle on
+SelectBond ''
+StyleBond invisible
+SelectAtom ''
+Fit to_axes
+CalcSecondary
+PaintRibbon atom_smooth
+DialColor on
+SelectAtom '@CA'
+ColorAtom 0.7 0.7 0.7
+SelectAtom '@CA & res.helix'
+ColorAtom 1 0 0
+SelectAtom '@CA & res.sheet'
+ColorAtom 0 1 1

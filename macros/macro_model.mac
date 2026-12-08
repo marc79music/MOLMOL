@@ -1,0 +1,30 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbD_model_final.pdb
+XMacStand macro_sausage_model.mac
+# DialSelect on
+SelectMol 'name != "ndsbD_model_final"'
+RemoveMol
+# DialStyle on
+SelectBond ''
+StyleBond invisible
+SelectAtom ''
+Fit to_axes
+CalcSecondary
+PaintRibbon atom_smooth
+#DialColor on
+SelectAtom '@N'
+ColorAtom 1 1 1
+SelectAtom 'name = "N" &  bfactor = 0'
+ColorAtom 1 1 1
+SelectAtom 'name = "N" &  bfactor = 1'
+ColorAtom 1 1 0.7
+SelectAtom 'name = "N" &  bfactor = 2'
+ColorAtom 1 1 0
+SelectAtom 'name = "N" &  bfactor = 3'
+ColorAtom 1 0.843 0
+SelectAtom 'name = "N" &  bfactor = 4'
+ColorAtom 1 0.647 0
+SelectAtom 'name = "N" &  bfactor = 5'
+ColorAtom 1 0.549 0
+SelectAtom 'name = "N" &  bfactor = 6'
+ColorAtom 0.647 0.165 0.165

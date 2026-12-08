@@ -1,0 +1,15 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbd_c103s.pdb
+DialSelect on
+SelectAtom ''
+Fit to_axes
+XMacStand pdb_charge.mac
+SelectAtom 'heavy'
+CalcPot vdw simplecharge 2 80 1.4 2 2 10 zero 'bpti.pot'
+AddSurface vdw contact 1.4 shaded
+ReadPot bpti.pot
+PaintSurface pot 1.4 '-0.3 1 0 0 0.0 1 1 1 0.3 0 0 1'
+PlotPar 21 29.7 18 0 500 0 1 1 0 3 1.0 75
+PlotTiff example4.tif
+WriteDump example4.mol
+Quit no

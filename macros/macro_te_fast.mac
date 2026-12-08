@@ -1,0 +1,23 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbD_te_fast_final.pdb
+XMacStand macro_sausage_te_fast.mac
+# DialSelect on
+SelectMol 'name != "ndsbD_te_fast_final"'
+RemoveMol
+# DialStyle on
+SelectBond ''
+StyleBond invisible
+SelectAtom ''
+Fit to_axes
+CalcSecondary
+PaintRibbon atom_smooth
+# DialColor on
+SelectAtom '@N'
+ColorAtom 0.7 0.7 0.7
+SelectAtom 'name = "N" &  bfactor > 0.25'
+ColorAtom 0.596 0.984 0.596
+# ci-dessus : color = pale green
+SelectAtom 'name = "N" &  bfactor > 3.0'
+ColorAtom 0 0.392 0
+# ci-dessus : color = dark green
+

@@ -1,0 +1,17 @@
+UserInterface 0 0 1 1 1 1
+ReadPdb ndsbD_mean.pdb
+XMacStand macro_sausage_rmsd.mac
+SelectMol 'name != "ndsbd_mean"'
+RemoveMol
+SelectBond ''
+StyleBond invisible
+SelectAtom ''
+CalcSecondary
+PaintRibbon atom
+SelectAtom '@N'
+ColorAtom 0.7 0.7 0.7
+SelectAtom '@N & res.helix'
+ColorAtom 1 0 0
+SelectAtom '@N & res.sheet'
+ColorAtom 0 1 1
+
